@@ -33,7 +33,7 @@ Double-check everything before submitting—**attention to detail matters!**
 ### 🚨 **How to Submit Your Challenge** 🚨  
 
 - Rename your repo with your details. Example format:  
-  `Module_04_StudentNo_Classcode_Group_Name-Surname_SDF02`  
+  `Module_04_LEBMOL25522_FTO2506_GroupA_Lebone-Moloi_SDF02`  
 
 - Submit your GitHub Repo link through the LMS. You will find the [SDF02] challenge in the **[Projects](https://learn.codespace.co.za/projects)** tab.  
 
